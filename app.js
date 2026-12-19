@@ -38,5 +38,5 @@ app.use((req,res) => {
 })
 
 app.listen(port, "0.0.0.0", () => {
-  console.log(`Super epic cool server at your disposal @ ${port}`);
+  console.log(`Super epic cool server at your disposal @ port:${port}, Check it out!`);
 })
