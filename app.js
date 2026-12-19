@@ -5,6 +5,7 @@ const port = process.env.PORT || 4000
 //4 favicon
 var favicon = require("serve-favicon");
 var path = require("path");
+const { error } = require("console");
 app.use(favicon(path.join(__dirname, "public", "favicon.ico")));
 
 //start of actual shit.
@@ -32,6 +33,10 @@ app.use("/api", (req,res) => {
     }
 }) // app.use(express.json());
 
+app.use((req,res) => {
+    req.status(404).json({error:"Path not found!"})
+})
+
 app.listen(port, "0.0.0.0", () => {
-  console.log(`Example app listening on port ${port}`);
+  console.log(`Super epic cool server at your disposal @ ${port}`);
 })
