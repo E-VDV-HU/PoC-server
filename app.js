@@ -3,10 +3,9 @@ const app = express()
 const port = process.env.PORT || 4000
 
 //4 favicon
-var express = require('express');
-var favicon = require('serve-favicon');
-var path = require('path');
-app.use(favicon(path.join(__dirname, 'public', 'favicon.ico')));
+var favicon = require("serve-favicon");
+var path = require("path");
+app.use(favicon(path.join(__dirname, "public", "favicon.ico")));
 
 //start of actual shit.
 const timeLog = (req, res, next) => {
