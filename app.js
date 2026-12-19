@@ -34,7 +34,7 @@ app.use("/api", (req,res) => {
 }) // app.use(express.json());
 
 app.use((req,res) => {
-    req.status(404).json({error:"Path not found!"})
+    res.status(404).json({error:"Path not found!"})
 })
 
 app.listen(port, "0.0.0.0", () => {
